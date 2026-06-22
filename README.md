@@ -1,16 +1,45 @@
-## Hi there 👋
+## Hi there 👋 
+## I am Sarath Saseendran
 
-<!--
-**Sarathmswyn/Sarathmswyn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | AI Solutions Developer
+Designing Products. Building Applications. Delivering AI Solutions.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- JavaScript
+- AI/LLM Integration
+- RAG Systems
+- REST APIs
+
+## 💼 Featured Projects
+
+### OhmD Solutions
+- Service Portfolio
+- Lead tracking
+- Dashboard analytics
+  
+### AI Customer Support System
+- RAG-based chatbot
+- Vector search
+- OpenAI integration
+
+### Business Management Platform CRM
+- Client management
+- Lead tracking
+- Dashboard analytics
+
+### Parking-Lot Finder
+- Product catalog
+- Shopping cart
+- Payment integration
+
+## 🌐 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/sarath-saseendran-wyn
+
+
+
